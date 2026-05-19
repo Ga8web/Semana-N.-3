@@ -1,0 +1,10 @@
+Repositorio: Es la carpeta donde se encuentra absolutamente
+ todo el proyecto, incluyendo archivos y cambios almacenados allí.
+
+Commit: Se refiere a guardar los cambios realizados en el proyecto
+ para poder saber después qué se estaba haciendo en cada momento.
+
+Push: Es el comando que se utiliza en la parte final del proyecto y sirve 
+para enviar los cambios (commits) del proyecto desde el repositorio
+ local hacia GitHub.
+

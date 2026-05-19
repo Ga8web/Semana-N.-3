@@ -1,0 +1,9 @@
+Es sumamente importante tener un registro de los cambios en un proyecto usando Git, porque permite ver 
+todos los pasos que se realizaron. Si algo sale mal o aparece un error, se puede revisar lo que se hizo y no 
+es necesario empezar desde cero.Además, Git muestra mensajes que uno escribe para recordar los cambios 
+realizados, lo que facilita entender la evolución del proyecto.Cuando un compañero se une al proyecto, también
+ puede ver estos registros y entender qué está sucediendo y qué avances hay en el trabajo.Esto facilita colaborar 
+y avanzar en equipo.
+
+Además, el uso de Git permite que no haya confusiones en el proyecto, ya que facilita guardar todos los cambios 
+sin que se pierdan.De esta forma, se puede revisar todo lo que se ha hecho en el proyecto en cualquier momento.
